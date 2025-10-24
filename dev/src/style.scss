@@ -18,6 +18,7 @@ $color-white: #FFF;
 body {
   background-color: $color-luxe-gray;
   color: $color-white;
+  margin:0px;
 }
 
 h1 {
@@ -26,4 +27,792 @@ h1 {
 
 a {
   color: $color-white;
+}
+
+
+//Desktop
+@media (width >= 992px) {
+
+body
+{
+
+padding-top: 50px;
+padding-right: 30px;
+padding-bottom: 50px;
+padding-left: 30px;
+
+}
+
+  .title
+  {
+font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 60px;
+line-height: 100%;
+letter-spacing: 5%;
+
+  }
+
+  .brand
+  {
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+line-height: 120%;
+letter-spacing: 9%;
+text-transform: uppercase;
+
+  }
+
+  .body
+  {
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+padding: 5px;
+width: 703px;
+    height: 120px;
+    margin:  30px auto;
+
+  }
+.body2
+  {
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+padding: 5px;
+width: 600px;
+    height: 90px;
+    margin:  30px auto;
+
+  }
+
+.detail-title-1, .detail-title-2, .detail-title-3, .detail-title-4, .detail-title-5
+{
+  font-family: Lora;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+margin: 5px 0px;
+
+}
+  .detail-caption-1, .detail-caption-2, .detail-caption-3, .detail-caption-4, .detail-caption-5
+  {
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 120%;
+letter-spacing: 0%;
+
+  }
+  .heading
+  {
+    text-align: center;
+    display:flex;
+  
+    flex-direction: column;
+    max-width: 703;
+max-height: 238;
+gap: 25px;
+margin:  30px auto;
+
+  }
+
+  .annotation-line
+  {
+    display: block;
+  }
+
+  .detail-1
+  {
+    position: absolute;
+    width: 385px;
+height: 79px;
+// top: 190px;
+// left: 156px;
+top: 20%;
+left: 10%;
+
+  }
+  .detail-2
+  {
+    position: absolute;
+    width: 420px;
+height: 98px;
+// top: 252px;
+// left: 825px;
+top: 30%;
+left: 57%;
+
+  }
+  .detail-3
+  {
+    position: absolute;
+    width: 406px;
+height: 98px;
+// top: 440px;
+// left: 880px;
+top: 54%;
+left: 61%;
+
+  }
+  .detail-4
+  {
+    position: absolute;
+    
+width: 428px;
+height: 79px;
+// top: 400px;
+// left: 243px;
+top: 51%;
+left: 17%;
+  }
+  .detail-5
+  {
+    position: absolute;
+    width: 280px;
+height: 79px;
+// top: 650px;
+// left: 403px;
+top: 82%;
+left: 27%;
+
+  }
+
+.detail-title-1
+{
+width: 258px;
+// height: 69px;
+}
+  .detail-caption-1
+  {
+ width: 258px;
+//  height: 69px;
+  }
+  .detail-title-2
+{
+width: 240px;
+// height: 88px;
+margin-left: 175px;
+}
+  .detail-caption-2
+  {
+ width: 240px;
+// height: 88px;
+margin-left: 175px;
+  }
+  .detail-title-3
+{
+width: 280px;
+// height: 88px;
+margin-left: 125px;
+}
+  .detail-caption-3
+  {
+ width: 280px;
+// height: 88px;
+margin-left: 125px;
+  }
+  .detail-title-4
+{
+width: 280px;
+// height: 69px;
+}
+  .detail-caption-4
+  {
+ width: 280px;
+// height: 69px;
+  }
+  .detail-title-5
+{
+width: 280px;
+// height: 69px;
+}
+  .detail-caption-5
+  {
+ width: 280px;
+// height: 69px;
+  }
+
+  
+   .detail-number-1, .detail-number-2, .detail-number-3, .detail-number-4, .detail-number-5
+  {
+    display: none;
+    color: $color-luxe-gray-light;
+  }
+
+  .circle-number-1, .circle-number-2, .circle-number-3, .circle-number-4, .circle-number-5
+  {
+    display:none;
+    opacity:0;
+    
+  }
+
+.main-image
+{
+width:100%;
+height:100%;
+display:block;
+}
+
+.main-image-wrapper
+{
+  position:relative;
+width:100%;
+height:100%;
+display: inline-block;
+
+}
+.detail-images
+{
+  display: flex;
+flex-direction: row;
+gap: 10%;
+}
+
+  .detail-1-image
+  {
+width:100%;
+height:100%;
+  }
+
+  .detail-2-image
+  {
+    width:100%;
+height:100%;
+  }
+}
+
+//Tablet
+@media (992px >= width >= 576px)  {
+ .title
+  {
+font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 44px;
+line-height: 100%;
+letter-spacing: 5%;
+
+  }
+
+  .brand
+  {
+    font-family: $font-sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+line-height: 120%;
+letter-spacing: 9%;
+text-transform: uppercase;
+
+  }
+
+  .body
+  {
+    font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+padding: 25px;
+    
+
+  }
+.body2
+  {
+    font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+padding: 25px;
+    
+
+  }
+
+.detail-title-1,.detail-title-2,.detail-title-3,.detail-title-4,.detail-title-5
+{
+  font-family: Lora;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+// text-align: right;
+color: $color-luxe-gray;
+
+}
+  .detail-caption-1,.detail-caption-2,.detail-caption-3,.detail-caption-4,.detail-caption-5
+  {
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 120%;
+letter-spacing: 0%;
+color: $color-luxe-gray;
+margin-left: 20px;
+width: 332px;
+    height: 36px;
+  }
+  .heading
+  {
+    text-align: center;
+    display:flex;
+  
+    flex-direction: column;
+    
+gap: 25px;
+padding: 50px 25px;
+
+
+  }
+
+  .detail-number-1, .detail-number-2, .detail-number-3, .detail-number-4, .detail-number-5
+  {
+    display: block;
+    font-family: $font-serif;
+    color: $color-luxe-gray-light;
+    font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+float:left;
+  margin-right: 10px;
+
+  }
+
+  .circle-number-1,.circle-number-2, .circle-number-3, .circle-number-4, .circle-number-5
+  {
+    display:block;
+    height: 30px;
+  width: 30px;
+  background-color: #393A3FBF;
+  color: $color-white;
+  border-radius: 50%;
+  text-align: center;
+  font-family: $font-serif;
+font-weight: 600;
+
+font-size: 16px;
+line-height: 180%;
+letter-spacing: 0%;
+
+
+  
+  }
+
+  .circle-number-1
+  {
+    position: absolute;
+    top:75px;
+    left: 270px;
+
+  }
+
+   .circle-number-2
+  {
+    position: absolute;
+    top:80px;
+    left: 520px;
+  }
+
+   .circle-number-3
+  {
+    position: absolute;
+    top:250px;
+    left: 545px;
+  }
+
+   .circle-number-4
+  {
+    position: absolute;
+    top:225px;
+    left: 325px;
+  }
+
+   .circle-number-5
+  {
+    position: absolute;
+    top:375px;
+    left: 265px;
+  }
+
+   .annotation-line
+  {
+    display: none;
+  }
+.details-box
+{
+  position: absolute;
+    top:470px;
+    
+   margin: 20px 20px;
+   
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+}
+.detail
+{
+// margin: 20px 0px;
+// width: 350px;
+    // height: 64px;
+}
+
+  .detail-1
+  {
+    // position: absolute;
+    // top:460px;
+    // width: 350px;
+    // height: 64px;
+  }
+  .detail-2
+  {
+  //   position: absolute;
+  //  top:560px;
+  //  width: 350px;
+    // height: 64px;
+  }
+  .detail-3
+  {
+    // position: absolute;
+    // top:660px;
+    // width: 350px;
+    // height: 64px;
+  }
+  .detail-4
+  {
+    // position: absolute;
+    // top:760px;
+    // width: 350px;
+    // height: 64px;
+  }
+  .detail-5
+  {
+    // position: absolute;
+    // top:860px;
+    // width: 350px;
+    // height: 64px;
+  }
+  
+
+
+.main-image
+{
+// width: 390px;
+// height: 945px;
+display: block;
+}
+
+.main-image-wrapper
+{
+position: relative;
+height: 945px;
+display: inline-block;
+padding: 0px 200px;
+}
+
+.detail-images
+{
+display: flex;
+flex-direction: row;
+gap: 15px;
+padding: 15px;
+}
+
+  .detail-1-image
+  {
+// width: 187.5px;
+// height: 216px;
+
+
+
+
+  }
+
+  .detail-2-image
+  {
+//     width: 187.5px;
+// height: 216px;
+  }
+}
+
+//mobile
+@media (width<=576px) {
+ .title
+  {
+font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 44px;
+line-height: 100%;
+letter-spacing: 5%;
+
+  }
+
+  .brand
+  {
+    font-family: $font-sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+line-height: 120%;
+letter-spacing: 9%;
+text-transform: uppercase;
+
+  }
+
+  .body
+  {
+    font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+// padding: 25px;
+height:216px ;
+width:340px;
+  }
+   .body2
+  {
+    font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+padding: 25px;
+height:108px ;
+width:340px;
+  }
+
+.detail-title-1,.detail-title-2,.detail-title-3,.detail-title-4,.detail-title-5
+{
+  font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+// text-align: right;
+color: $color-luxe-gray;
+
+}
+  .detail-caption-1,.detail-caption-2,.detail-caption-3,.detail-caption-4,.detail-caption-5
+  {
+    font-family: $font-sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 120%;
+letter-spacing: 0%;
+color: $color-luxe-gray;
+margin-left: 20px;
+width: 332px;
+    height: 36px;
+  }
+  .heading
+  {
+    text-align: center;
+    display:flex;
+  
+    flex-direction: column;
+    
+gap: 25px;
+padding: 50px 25px;
+
+
+  }
+
+  .detail-number-1, .detail-number-2, .detail-number-3, .detail-number-4, .detail-number-5
+  {
+    display: block;
+    font-family: $font-serif;
+    color: $color-luxe-gray-light;
+    font-family: $font-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+float:left;
+  margin-right: 10px;
+
+  }
+
+  .circle-number-1,.circle-number-2, .circle-number-3, .circle-number-4, .circle-number-5
+  {
+    display:block;
+    height: 30px;
+  width: 30px;
+  background-color: #393A3FBF;
+  color: $color-white;
+  border-radius: 50%;
+  text-align: center;
+  font-family: $font-serif;
+font-weight: 600;
+
+font-size: 16px;
+line-height: 180%;
+letter-spacing: 0%;
+
+
+  
+  }
+
+  .circle-number-1
+  {
+    position: absolute;
+    top:75px;
+    left: 70px;
+  }
+
+   .circle-number-2
+  {
+    position: absolute;
+    top:80px;
+    left: 325px;
+  }
+
+   .circle-number-3
+  {
+    position: absolute;
+    top:250px;
+    left: 345px;
+  }
+
+   .circle-number-4
+  {
+    position: absolute;
+    top:225px;
+    left: 125px;
+  }
+
+   .circle-number-5
+  {
+    position: absolute;
+    top:375px;
+    left: 70px;
+  }
+
+   .annotation-line
+  {
+    display: none;
+  }
+.details-box
+{
+  position: absolute;
+    top:470px;
+    
+   margin: 20px 20px;
+   
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+}
+.detail
+{
+// margin: 20px 0px;
+// width: 350px;
+    // height: 64px;
+}
+
+  .detail-1
+  {
+    // position: absolute;
+    // top:460px;
+    // width: 350px;
+    // height: 64px;
+  }
+  .detail-2
+  {
+  //   position: absolute;
+  //  top:560px;
+  //  width: 350px;
+    // height: 64px;
+  }
+  .detail-3
+  {
+    // position: absolute;
+    // top:660px;
+    // width: 350px;
+    // height: 64px;
+  }
+  .detail-4
+  {
+    // position: absolute;
+    // top:760px;
+    // width: 350px;
+    // height: 64px;
+  }
+  .detail-5
+  {
+    // position: absolute;
+    // top:860px;
+    // width: 350px;
+    // height: 64px;
+  }
+  
+
+
+.main-image
+{
+// width: 390px;
+// height: 945px;
+display: block;
+}
+
+.main-image-wrapper
+{
+position: relative;
+height: 945px;
+display: inline-block;
+}
+
+.detail-images
+{
+display: flex;
+flex-direction: row;
+gap: 15px;
+}
+
+  .detail-1-image
+  {
+width: 187.5px;
+height: 216px;
+
+
+
+
+  }
+
+  .detail-2-image
+  {
+    width: 187.5px;
+height: 216px;
+  }
 }
